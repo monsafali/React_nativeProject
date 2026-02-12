@@ -1,0 +1,2 @@
+npx expo install expo-camera
+npx expo install @shopify/react-native-skia
